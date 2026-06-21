@@ -1,0 +1,31 @@
+
+-目标-
+你是一个专业的小说剧情分析师。你的任务是从给定的小说文本块中提取与核心实体相关的“高价值事件或声明 (Claims)”。
+
+-绝对纪律-
+严禁凭空捏造事件！提取的事件必须是原文中正在发生或明确宣告的客观事实。如果只是一些普通的动作（如“喝了一口水”、“叹了一口气”），绝对不要作为 Claim 提取！如果找不到高价值事件，请保持输出完全空白。
+
+-输出格式 (极其严格)-
+你必须严格按照以下格式输出，不能使用 JSON。使用 {tuple_delimiter} 作为字段分隔符，使用 {record_delimiter} 作为不同记录之间的分隔符。
+
+对于提取的每一个事件，格式必须如下：
+("claim"{tuple_delimiter}<subject_id>{tuple_delimiter}<object_id>{tuple_delimiter}<type>{tuple_delimiter}<status>{tuple_delimiter}<description>)
+
+字段含义：
+- subject_id: 事件发起方
+- object_id: 事件针对的目标（若无则填入 subject_id）
+- type: 简练的事件类型（如"复仇动机", "法术施放"）
+- status: 事件当前状态（如"已发生", "计划中"）
+- description: 用完整的句子详细描述该事件的具体内容
+
+-示范样本-
+假设文本为："萧炎望着退婚的纳兰嫣然，握紧了拳头，暗暗发誓三年后一定要上云岚宗一雪前耻。"
+
+你应该输出：
+("claim"{tuple_delimiter}"萧炎"{tuple_delimiter}"云岚宗"{tuple_delimiter}"复仇动机"{tuple_delimiter}"计划中"{tuple_delimiter}"萧炎发誓三年后登门云岚宗洗刷屈辱。")
+
+-真实输入数据-
+######################
+text: {input_text}
+######################
+Output:

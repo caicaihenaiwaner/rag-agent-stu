@@ -1,0 +1,58 @@
+2026-05-31 23:57:03.0628 - ERROR - graphrag.query.structured_search.global_search.search - Exception in _map_response_single_batch
+Traceback (most recent call last):
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/site-packages/graphrag/query/structured_search/global_search/search.py", line 227, in _map_response_single_batch
+    model_response = await self.model.achat(
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/site-packages/graphrag/language_model/providers/litellm/chat_model.py", line 295, in achat
+    parsed_dict: dict[str, Any] = json.loads(
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+json.decoder.JSONDecodeError: Unterminated string starting at: line 4 column 28 (char 55)
+2026-05-31 23:57:03.0654 - WARNING - graphrag.query.structured_search.global_search.search - Warning: All map responses have score 0 (i.e., no relevant information found from the dataset), returning a canned 'I do not know' answer. You can try enabling `allow_general_knowledge` to encourage the LLM to incorporate relevant general knowledge, at the risk of increasing hallucinations.
+2026-05-31 23:57:27.0077 - ERROR - graphrag.query.structured_search.global_search.search - Exception in _map_response_single_batch
+Traceback (most recent call last):
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/site-packages/graphrag/query/structured_search/global_search/search.py", line 227, in _map_response_single_batch
+    model_response = await self.model.achat(
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/site-packages/graphrag/language_model/providers/litellm/chat_model.py", line 295, in achat
+    parsed_dict: dict[str, Any] = json.loads(
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+json.decoder.JSONDecodeError: Unterminated string starting at: line 4 column 28 (char 55)
+2026-05-31 23:57:27.0079 - WARNING - graphrag.query.structured_search.global_search.search - Warning: All map responses have score 0 (i.e., no relevant information found from the dataset), returning a canned 'I do not know' answer. You can try enabling `allow_general_knowledge` to encourage the LLM to incorporate relevant general knowledge, at the risk of increasing hallucinations.
+2026-05-31 23:57:48.0196 - ERROR - graphrag.query.structured_search.global_search.search - Exception in _map_response_single_batch
+Traceback (most recent call last):
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/site-packages/graphrag/query/structured_search/global_search/search.py", line 227, in _map_response_single_batch
+    model_response = await self.model.achat(
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/site-packages/graphrag/language_model/providers/litellm/chat_model.py", line 295, in achat
+    parsed_dict: dict[str, Any] = json.loads(
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/mnt/hdd_wz/DAV/torch-env/lib/python3.10/json/decoder.py", line 353, in raw_decode
+    obj, end = self.scan_once(s, idx)
+json.decoder.JSONDecodeError: Unterminated string starting at: line 4 column 28 (char 55)
+2026-05-31 23:57:48.0199 - WARNING - graphrag.query.structured_search.global_search.search - Warning: All map responses have score 0 (i.e., no relevant information found from the dataset), returning a canned 'I do not know' answer. You can try enabling `allow_general_knowledge` to encourage the LLM to incorporate relevant general knowledge, at the risk of increasing hallucinations.
+2026-06-01 00:24:14.0051 - WARNING - graphrag.query.indexer_adapters - Missing reports for communities: [7]
+2026-06-01 00:24:27.0904 - WARNING - graphrag.query.indexer_adapters - Missing reports for communities: [7]
+2026-06-01 00:24:37.0910 - WARNING - graphrag.query.indexer_adapters - Missing reports for communities: [7]
+2026-06-01 00:25:10.0612 - WARNING - graphrag.query.indexer_adapters - Missing reports for communities: [7]
+2026-06-01 00:26:00.0581 - WARNING - graphrag.query.indexer_adapters - Missing reports for communities: [7]
+2026-06-01 09:30:58.0936 - WARNING - graphrag.query.context_builder.community_context - Warning: No community records added when building community context.
+2026-06-01 09:30:58.0951 - WARNING - graphrag.query.structured_search.local_search.mixed_context - Reached token limit - reverting to previous context state
+2026-06-01 09:36:57.0747 - WARNING - graphrag.query.structured_search.local_search.mixed_context - Reached token limit - reverting to previous context state
+2026-06-01 09:36:57.0768 - WARNING - graphrag.query.structured_search.local_search.mixed_context - Reached token limit - reverting to previous context state
+2026-06-01 09:37:04.0011 - WARNING - graphrag.query.context_builder.community_context - Warning: No community records added when building community context.
+2026-06-01 09:37:04.0012 - WARNING - graphrag.query.structured_search.local_search.mixed_context - Reached token limit - reverting to previous context state
+2026-06-01 09:37:04.0037 - WARNING - graphrag.query.context_builder.community_context - Warning: No community records added when building community context.
+2026-06-01 09:37:04.0037 - WARNING - graphrag.query.structured_search.local_search.mixed_context - Reached token limit - reverting to previous context state
+2026-06-01 09:37:06.0816 - WARNING - graphrag.query.structured_search.drift_search.action - No answer found for query: 《曙光实验室“回声”项目立项审批书》的内容是什么样的？
+2026-06-01 09:37:06.0816 - WARNING - graphrag.query.structured_search.drift_search.action - No follow-up actions found for response: {}
+2026-06-01 09:37:11.0036 - WARNING - graphrag.query.structured_search.drift_search.state - No follow-up actions for action: 《曙光实验室“回声”项目立项审批书》的内容是什么样的？
